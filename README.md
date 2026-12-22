@@ -10,7 +10,9 @@
   <a href="mailto:bayusamudrab08@gmail.com">
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Discord-lyeiz-18181B?style=for-the-badge&logo=discord&logoColor=EF4444" alt="Discord lyeiz" />
+  <a href="https://discord.gg/2q4yZYrHq">
+    <img src="https://img.shields.io/badge/Discord-lyeiz-18181B?style=for-the-badge&logo=discord&logoColor=EF4444" alt="Discord lyeiz" />
+  </a>
   <a href="https://sembako-smart.vercel.app/demo">
     <img src="https://img.shields.io/badge/Live_Demo-18181B?style=for-the-badge&logo=vercel&logoColor=EF4444" alt="SembakoSmart Demo" />
   </a>
