@@ -44,6 +44,7 @@
 | Project | Description | Stack | Access |
 | :--- | :--- | :--- | :--- |
 | **SembakoSmart** | Full-stack POS, Smart Inventory, Stock Opname, Restock Forecasting & RBAC web application for MSME grocery retail. | Next.js · TypeScript · Tailwind · Prisma · PostgreSQL | [Repository](https://github.com/lyeiz/Sembako-Smart) · [Live Demo](https://sembako-smart.vercel.app/demo) |
+| **SIDO Financial Analytics** | End-to-end quarterly financial analysis (2023–2025) for PT Sido Muncul Tbk (IDX: SIDO) with accounting validation, financial ratio modeling, and an interactive CSV-upload dashboard. | Python · Pandas · Plotly · Streamlit | [Repository](https://github.com/lyeiz/pt-sido-financial-analytics) |
 | **Aetheria Project** | Original Roblox action-adventure & elemental pet combat game with server-authoritative combat, skill systems, and custom VFX *(Ongoing · Pre-Alpha)*. | Luau · Roblox Studio · Rojo | [Roblox Page](https://www.roblox.com/games/80071448801087/Aetheria-Project) · `Private Source` |
 | **Sprout Skies** | Open-source Roblox simulator game featuring pets, eggs, islands, exploration, quests, and progression systems. | Luau · Roblox Studio | [Repository](https://github.com/lyeiz/Roblox-Sprout-Skies-) · [Play on Roblox](https://www.roblox.com/games/127923929363770/Sprout-Skies) |
 
