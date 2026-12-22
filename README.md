@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm lyeiz 👋</h1>
+<h1 align="center">Hi, I'm lyeiz </h1>
 
 <p align="center">
   <img src="./assets/banner.png" width="900" alt="lyeiz monochrome anime banner" />
@@ -20,17 +20,17 @@
 
 ---
 
-### 🌟 About Me
+###  About Me
 
-- 💻 **Informatics Engineering Student** focused on turning real-world operational problems into clean, production-ready web systems.
-- 🧠 **Project Manager & Full-Stack Developer** — comfortable bridging client requirements, UI/UX flows, backend APIs, and cloud deployments.
-- 🚀 Recently shipped **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** — a full-stack POS, Inventory, Stock Opname & Demand Forecasting web app built with Next.js, TypeScript, Prisma, and PostgreSQL ([Try Live Interactive Sandbox](https://sembako-smart.vercel.app/demo)).
-- 🌱 Currently diving deeper into **Data Science, Machine Learning, and Applied AI**.
-- 🎧 Dark monochrome manga/anime enjoyer who believes good software should look just as clean as it runs.
+-  **Informatics Engineering Student** focused on turning real-world operational problems into clean, production-ready web systems.
+-  **Project Manager & Full-Stack Developer** — comfortable bridging client requirements, UI/UX flows, backend APIs, and cloud deployments.
+-  Recently shipped **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** — a full-stack POS, Inventory, Stock Opname & Demand Forecasting web app built with Next.js, TypeScript, Prisma, and PostgreSQL ([Try Live Interactive Sandbox](https://sembako-smart.vercel.app/demo)).
+-  Currently diving deeper into **Data Science, Machine Learning, and Applied AI**.
+-  Dark monochrome manga/anime enjoyer who believes good software should look just as clean as it runs.
 
 ---
 
-### 🚀 Featured Project
+###  Featured Project
 
 <div align="center">
 
