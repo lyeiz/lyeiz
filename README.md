@@ -4,7 +4,7 @@
   <img src="./assets/banner.png" width="900" alt="lyeiz monochrome anime banner" />
 </p>
 
-<h3 align="center">Informatics Engineering Student · Project Manager & Full-Stack Developer from Indonesia 🇮🇩</h3>
+<h3 align="center">Informatics Engineering Student · Project Manager & Full-Stack Developer from Indonesia</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bayu-samudra-b-a78282391/">
@@ -46,7 +46,7 @@
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" />
@@ -65,7 +65,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=lyeiz&show_icons=true&bg_color=0d1117&title_color=ef4444&icon_color=f87171&text_color=e4e4e7&border_color=27272a&hide_border=false&count_private=true" alt="lyeiz GitHub Stats" height="170" />
@@ -78,7 +78,15 @@
 
 ---
 
-### ✍️ Random Dev Quote
+<p align="center">
+  <img src="./assets/cute_duo_1.png" width="320" alt="Homura and Madoka maid duo" />
+  &nbsp;&nbsp;
+  <img src="./assets/cute_duo_2.png" width="320" alt="Homura and Madoka winter duo" />
+</p>
+
+---
+
+### Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
