@@ -7,9 +7,6 @@
 <h3 align="center">Informatics Engineering Student · Project Manager & Full-Stack Developer from Indonesia</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bayu-samudra-b-a78282391/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="mailto:bayusamudrab08@gmail.com">
     <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
