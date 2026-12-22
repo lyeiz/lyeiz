@@ -20,17 +20,17 @@
 
 ---
 
-<img align="right" src="./assets/mascot_fullbody.png" width="145" alt="lyeiz full-body anime mascot" />
-
 ### About Me
 
-- **CS Student** — Informatics, Indonesia
-- **PM & Full-Stack Dev** — web & cloud apps
-- Built **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** ([Live Demo](https://sembako-smart.vercel.app/demo))
-- Learning **Data Science, ML & AI**
-- Dark monochrome anime & manga fan
+- **Informatics Engineering Student** focused on turning real-world operational problems into clean, production-ready web systems.
+- **Project Manager & Full-Stack Developer** — comfortable bridging client requirements, UI/UX flows, backend APIs, and cloud deployments.
+- Recently shipped **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** — a full-stack POS, Inventory, Stock Opname & Demand Forecasting web app built with Next.js, TypeScript, Prisma, and PostgreSQL ([Try Live Interactive Sandbox](https://sembako-smart.vercel.app/demo)).
+- Currently diving deeper into **Data Science, Machine Learning, and Applied AI**.
+- Dark monochrome manga & anime enjoyer who believes good software should look just as clean as it runs.
 
-<br clear="right" />
+<p align="center">
+  <img src="./assets/mascot_fullbody.png" width="260" alt="lyeiz full-body anime mascot" />
+</p>
 
 ---
 
