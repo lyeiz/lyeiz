@@ -27,7 +27,7 @@
 - **Informatics Engineering Student** based in Indonesia, focused on turning real-world operational problems into clean, production-ready web systems.
 - **Project Manager & Full-Stack Developer** — comfortable bridging client requirements, UI/UX flows, backend APIs, and cloud deployments.
 - Recently shipped **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** — a full-stack POS, Inventory, Stock Opname & Demand Forecasting web app built with Next.js, TypeScript, Prisma, and PostgreSQL ([Try Live Interactive Sandbox](https://sembako-smart.vercel.app/demo)).
-- Currently building **Atheria Project** — an original Roblox action-adventure & elemental pet combat game engineered with Luau and Rojo *(Private / Closed Source)*.
+- Currently building **[Aetheria Project](https://www.roblox.com/games/80071448801087/Aetheria-Project)** *(Ongoing · Pre-Alpha · Private Source)* and published **[Sprout Skies](https://www.roblox.com/games/127923929363770/Sprout-Skies)** *(Open Source)* on Roblox using Luau and Rojo.
 - Exploring **Data Science, Machine Learning, and Applied AI**.
 - Dark monochrome manga and anime enjoyer who believes good software should look just as clean as it runs.
 
@@ -44,7 +44,8 @@
 | Project | Description | Stack | Access |
 | :--- | :--- | :--- | :--- |
 | **SembakoSmart** | Full-stack POS, Smart Inventory, Stock Opname, Restock Forecasting & RBAC web application for MSME grocery retail. | Next.js · TypeScript · Tailwind · Prisma · PostgreSQL | [Repository](https://github.com/lyeiz/Sembako-Smart) · [Live Demo](https://sembako-smart.vercel.app/demo) |
-| **Atheria Project** | Original Roblox action-adventure & elemental pet combat game with server-authoritative combat, skill systems, and custom VFX. | Luau · Roblox Studio · Rojo | `Private · Closed Source` |
+| **Aetheria Project** | Original Roblox action-adventure & elemental pet combat game with server-authoritative combat, skill systems, and custom VFX *(Ongoing · Pre-Alpha)*. | Luau · Roblox Studio · Rojo | [Roblox Page](https://www.roblox.com/games/80071448801087/Aetheria-Project) · `Private Source` |
+| **Sprout Skies** | Open-source Roblox simulator game featuring pets, eggs, islands, exploration, quests, and progression systems. | Luau · Roblox Studio | [Repository](https://github.com/lyeiz/Roblox-Sprout-Skies-) · [Play on Roblox](https://www.roblox.com/games/127923929363770/Sprout-Skies) |
 
 </div>
 
