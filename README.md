@@ -20,7 +20,7 @@
 
 ---
 
-<img align="right" src="./assets/mascot_animated.gif" width="215" alt="lyeiz full-body anime mascot" />
+<img align="right" src="./assets/mascot_fullbody.png" width="215" alt="lyeiz full-body anime mascot" />
 
 ### About Me
 
