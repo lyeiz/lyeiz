@@ -75,7 +75,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lyeiz/lyeiz/output/github-snake-dark.svg" alt="lyeiz contribution snake" />
+  <img src="./assets/github-snake-dark.svg" width="100%" alt="lyeiz contribution snake" />
 </p>
 
 <p align="center">
