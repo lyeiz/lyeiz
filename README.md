@@ -75,6 +75,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/lyeiz/lyeiz/output/github-snake-dark.svg" alt="lyeiz contribution snake" />
+</p>
+
+<p align="center">
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
