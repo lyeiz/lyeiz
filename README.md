@@ -29,7 +29,8 @@
 
 - **Informatics Engineering Student** based in Indonesia, focused on turning real-world operational problems into clean, production-ready web systems.
 - **Project Manager & Full-Stack Developer** — comfortable bridging client requirements, UI/UX flows, backend APIs, and cloud deployments.
-- Recently shipped **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** — a full-stack POS, Inventory, Stock Opname & Demand Forecasting web app built with Next.js, TypeScript, Prisma, and PostgreSQL ([Try Live Interactive Sandbox](https://sembako-smart.vercel.app/demo)).
+- Recently shipped **[Go Flight](https://github.com/lyeiz/goflight)** — a Traveloka-inspired mobile flight booking app built with Flutter & Dart featuring interactive seat selection, TPayLater, e-Ticket QR check-in, flight status tracking, and an AI Travel Assistant.
+- Built **[SembakoSmart](https://github.com/lyeiz/Sembako-Smart)** — a full-stack POS, Inventory, Stock Opname & Demand Forecasting web app built with Next.js, TypeScript, Prisma, and PostgreSQL ([Try Live Interactive Sandbox](https://sembako-smart.vercel.app/demo)).
 - Currently building **[Aetheria Project](https://www.roblox.com/games/80071448801087/Aetheria-Project)** *(Ongoing · Pre-Alpha · Private Source)* and published **[Sprout Skies](https://www.roblox.com/games/127923929363770/Sprout-Skies)** *(Open Source)* on Roblox using Luau and Rojo.
 - Exploring **Data Science, Machine Learning, and Applied AI**.
 - Dark monochrome manga and anime enjoyer who believes good software should look just as clean as it runs.
@@ -46,6 +47,7 @@
 
 | Project | Description | Stack | Access |
 | :--- | :--- | :--- | :--- |
+| **Go Flight** | Traveloka-inspired mobile flight booking app featuring custom calendar & class pickers, interactive seat map, multi-method payment & TPayLater, e-Ticket QR check-in, flight status tracker, and AI Travel Assistant. | Flutter · Dart · Android · iOS | [Repository](https://github.com/lyeiz/goflight) |
 | **SembakoSmart** | Full-stack POS, Smart Inventory, Stock Opname, Restock Forecasting & RBAC web application for MSME grocery retail. | Next.js · TypeScript · Tailwind · Prisma · PostgreSQL | [Repository](https://github.com/lyeiz/Sembako-Smart) · [Live Demo](https://sembako-smart.vercel.app/demo) |
 | **SIDO Financial Analytics** | End-to-end quarterly financial analysis (2023–2025) for PT Sido Muncul Tbk (IDX: SIDO) with accounting validation, financial ratio modeling, and an interactive CSV-upload dashboard. | Python · Pandas · Plotly · Streamlit | [Repository](https://github.com/lyeiz/pt-sido-financial-analytics) |
 | **Aetheria Project** | Original Roblox action-adventure & elemental pet combat game with server-authoritative combat, skill systems, and custom VFX *(Ongoing · Pre-Alpha)*. | Luau · Roblox Studio · Rojo | [Roblox Page](https://www.roblox.com/games/80071448801087/Aetheria-Project) · `Private Source` |
@@ -60,7 +62,7 @@
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,lua,nextjs,react,tailwind,nodejs,postgres,prisma,git,figma&theme=dark&perline=6" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,dart,lua,flutter,nextjs,react,tailwind,nodejs,postgres,prisma,git,figma&theme=dark&perline=7" alt="Tech Stack" />
 </p>
 
 <p align="center">
